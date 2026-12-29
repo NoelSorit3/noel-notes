@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#06070D</color>
+    <color name="ink">#F3F6FC</color>
+    <color name="ink2">#A6B0C6</color>
+    <color name="ink3">#67718A</color>
+    <color name="cyan">#46D9FF</color>
+    <color name="violet">#9B7BFF</color>
+    <color name="pink">#FF6FB5</color>
+</resources>

@@ -1,0 +1,17 @@
+# Saídas de build (regeradas por tools/build_apk.sh e tools/build_rust.sh)
+# dist/ fica versionada: guarda o APK assinado da versão atual.
+/build/
+/rust/target/
+/tools/logs/
+*.class
+
+# Assinatura: chave privada e senha nunca vão para o repositório
+/keystore/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+*.iml
